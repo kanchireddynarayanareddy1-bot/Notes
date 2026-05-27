@@ -1,0 +1,1 @@
+ansible-playbook -i inventory.ini 01-ec2_instance.yaml -e "instances=['mongodb','redis','mysql','rabbitmq','catalogue','user','cart','shipping','payment','frontend']
