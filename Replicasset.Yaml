@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: ReplicaSet-demo
+  labels:
+    name: roboshop
+    env: dev
+    purpose: rs
+spec:
+  replicas: 3
+  selectors:
+    matchlabels:
+      name: roboshop
+      env: dev
+      purpose: rs
+  template:
+   metadata:
+    labels:
+      name: roboshop
+      env: dev
+      purpose: rs
+   spec:
+    conatiners:
+    - name: nginx
+      image: nginx
+	
+    	
+			
